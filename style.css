@@ -1,0 +1,33 @@
+/* ===== Variabel & dasar ===== */
+:root { --accent: #38e1c6; --bg: #0f141b; --card: #171f29; --muted: #9aa8b8; }
+html { scroll-behavior: smooth; }
+body { background: var(--bg); font-family: 'Plus Jakarta Sans', sans-serif; }
+a { color: var(--accent); text-decoration: none; }
+section { padding: 90px 0; scroll-margin-top: 20px; }
+.alt { background: #121922; }
+.accent { color: var(--accent); }
+.muted { color: var(--muted); }
+.title { font-weight: 800; text-align: center; margin-bottom: 48px; }
+.title::after { content: ""; display: block; width: 60px; height: 4px; margin: 12px auto 0; background: var(--accent); border-radius: 4px; }
+
+/* ===== Navigasi ===== */
+.navbar { background: rgba(15, 20, 27, .92); backdrop-filter: blur(10px); }
+.nav-link.active { color: var(--accent) !important; }
+
+/* ===== Hero ===== */
+.hero { min-height: 100vh; padding: 110px 0 60px; background: radial-gradient(circle at 80% 30%, #173b3f 0, transparent 45%); }
+.profile { width: min(320px, 70vw); aspect-ratio: 1; object-fit: cover; border-radius: 50%; border: 5px solid var(--accent); box-shadow: 0 0 60px rgba(56, 225, 198, .3); }
+.cursor { color: var(--accent); animation: blink 1s step-end infinite; }
+@keyframes blink { 50% { opacity: 0; } }
+.btn-accent { background: var(--accent); color: #06221e; font-weight: 600; border-radius: 50px; padding: 10px 26px; }
+.btn-accent:hover { background: #6cf0da; color: #06221e; }
+
+/* ===== Kartu ===== */
+.box, .card-x { background: var(--card); border: 1px solid #263140; border-radius: 18px; padding: 26px; }
+.card-x { height: 100%; transition: transform .25s, border-color .25s; }
+.card-x:hover { transform: translateY(-8px); border-color: var(--accent); }
+.card-x > i { font-size: 2.2rem; color: var(--accent); }
+
+/* ===== Animasi muncul ===== */
+.js .reveal { opacity: 0; transform: translateY(30px); transition: .7s; }
+.js .reveal.show { opacity: 1; transform: none; }
