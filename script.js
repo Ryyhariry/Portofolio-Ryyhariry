@@ -16,7 +16,7 @@ const projects = [
   { judul: "Tugas Pemrograman Web", ket: "Kumpulan tugas mata kuliah Pemrograman Web.", tag: "Web", ikon: "bi-globe", link: GH + "kodingan_pemrogramanWeb/tree/main/Tugas%20Pemrograman%20Web" },
   { judul: "Login Flutter", ket: "Latihan membuat halaman login dengan Flutter.", tag: "Flutter", ikon: "bi-phone", link: GH + "fluttercreate" },
   { judul: "Belajar C++", ket: "Latihan dasar pemrograman dengan C++.", tag: "C++", ikon: "bi-terminal", link: GH + "Belajar-C-" },
-  { judul: "Website Portofolio", ket: "Website portofolio responsif yang sedang kamu lihat.", tag: "Bootstrap", ikon: "bi-window", link: "#home" },
+  { judul: "Website Portofolio", ket: "Website portofolio responsif yang sedang kamu lihat.", tag: "Bootstrap", ikon: "bi-window", link: "https://github.com/Ryyhariry/Portofolio-Ryyhariry" },
 ];
 
 // ===== Tampilkan skills & proyek =====
